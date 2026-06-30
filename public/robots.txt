@@ -1,0 +1,24 @@
+# 🚀 Ateliê Doçura — Robots.txt
+# https://ateliedocura.com.br
+
+# Permitir que todos os crawlers acessem o site
+User-agent: *
+Allow: /
+
+# Desabilitar crawling de URLs com parâmetros para evitar conteúdo duplicado
+# (Ajuste conforme necessário quando houver parâmetros de busca/filtro)
+# Disallow: /*?*
+
+# Crawl-delay: reduz a frequência de crawling para não sobrecarregar o servidor
+Crawl-delay: 10
+
+# Sitemaps
+Sitemap: https://ateliedocura.com.br/sitemap.xml
+
+# Google Image Search — otimização para imagens
+User-agent: Googlebot-Image
+Allow: /*
+
+# Google Mobile — otimização para mobile
+User-agent: Googlebot-Mobile
+Allow: /

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ateliedocura.com.br</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    
+    <!-- Imagens do site para indexação no Google Images -->
+    <image:image>
+      <image:loc>https://ateliedocura.com.br/images/hero/hero-bg.webp</image:loc>
+      <image:title>Buffet de Eventos Premium - Ateliê da Doçura</image:title>
+      <image:caption>Mesa de buffet elegantemente decorada para evento premium</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ateliedocura.com.br/images/og-image.webp</image:loc>
+      <image:title>Ateliê da Doçura - Buffet Premium</image:title>
+      <image:caption>Ateliê da Doçura - Buffet de Eventos Premium em São Paulo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ateliedocura.com.br/images/gallery/gallery-01.webp</image:loc>
+      <image:title>Mesa elegante decorada para evento</image:title>
+      <image:caption>Decoração sofisticada para eventos especiais</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ateliedocura.com.br/images/gallery/gallery-02.webp</image:loc>
+      <image:title>Buffet com finger foods sofisticados</image:title>
+      <image:caption>Gastronomia premium em finger foods</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ateliedocura.com.br/images/gallery/gallery-03.webp</image:loc>
+      <image:title>Taças brindando em celebração</image:title>
+      <image:caption>Momentos especiais em celebrações elegantes</image:caption>
+    </image:image>
+  </url>
+</urlset>

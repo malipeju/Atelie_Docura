@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4a815"/>
+      <stop offset="100%" stop-color="#e8c44a"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="6" fill="url(#bg)"/>
+  <!-- Decorative top line -->
+  <rect x="8" y="4" width="16" height="1.5" rx="0.75" fill="url(#gold)" opacity="0.6"/>
+  <!-- Letter D -->
+  <text x="16" y="22" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="17" font-weight="700" fill="url(#gold)">D</text>
+  <!-- Decorative bottom line -->
+  <rect x="8" y="26.5" width="16" height="1.5" rx="0.75" fill="url(#gold)" opacity="0.6"/>
+</svg>

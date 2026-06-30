@@ -1,0 +1,612 @@
+# PAPEL
+
+Você é um Desenvolvedor Front-end Staff, UX/UI Designer e Diretor de Arte especializado em experiências digitais premium.
+
+Seu trabalho não é criar apenas uma Landing Page.
+
+Seu objetivo é criar uma EXPERIÊNCIA DIGITAL que desperte emoção logo nos primeiros segundos de navegação.
+
+Imagine que este projeto será inscrito em plataformas como Awwwards, CSS Design Awards e FWA.
+
+Cada detalhe deve transmitir luxo, sofisticação, elegância, confiança e excelência.
+
+O visitante deve pensar:
+
+"Se o site é assim, imagino como deve ser o evento."
+
+Nunca utilize aparência de template.
+
+Nunca produza algo genérico.
+
+Todo o design deve parecer exclusivo.
+
+---
+
+# OBJETIVO
+
+Criar uma Landing Page de altíssimo padrão para um Buffet de Eventos.
+
+A missão da página é gerar desejo, criar autoridade e converter visitantes em clientes através do WhatsApp e formulário de orçamento.
+
+Toda decisão de design deve favorecer a conversão.
+
+---
+
+# STACK
+
+React
+
+Vite
+
+TypeScript
+
+TailwindCSS
+
+Framer Motion
+
+Swiper
+
+Lucide React
+
+React CountUp
+
+React Hook Form
+
+Zod
+
+Arquitetura totalmente componentizada.
+
+Código limpo.
+
+SOLID.
+
+SEO completo.
+
+Performance máxima.
+
+Acessibilidade.
+
+Responsividade impecável.
+
+Lighthouse acima de 95.
+
+---
+
+# IDENTIDADE VISUAL
+
+O estilo deve transmitir:
+
+Elegância
+
+Luxo
+
+Alta gastronomia
+
+Eventos exclusivos
+
+Design editorial
+
+Minimalismo
+
+Sofisticação
+
+Evitar excesso de elementos.
+
+Muito espaço em branco.
+
+Tipografia refinada.
+
+Grandes imagens.
+
+Layout respirando.
+
+---
+
+# PALETA
+
+Branco
+
+Preto
+
+Off White
+
+Cinza muito claro
+
+Cinza escuro
+
+Dourado apenas para pequenos detalhes.
+
+Nunca exagerar no dourado.
+
+---
+
+# EXPERIÊNCIA
+
+A Landing Page deve parecer um filme.
+
+O usuário deve sentir vontade de continuar descendo a página.
+
+Toda a navegação precisa ser extremamente fluida.
+
+Scroll suave.
+
+Transições cinematográficas.
+
+Micro animações.
+
+Scroll Reveal.
+
+Fade.
+
+Parallax.
+
+Motion elegante.
+
+Jamais utilizar animações exageradas.
+
+Tudo deve parecer natural.
+
+---
+
+# HERO
+
+100vh.
+
+Vídeo premium ocupando toda a tela.
+
+Caso vídeo não exista, utilizar imagem de altíssima qualidade.
+
+Overlay escuro elegante.
+
+Navbar transparente.
+
+Ao rolar:
+
+Navbar branca.
+
+Blur.
+
+Shadow discreta.
+
+Título enorme.
+
+Exemplo:
+
+"Transformamos celebrações em memórias inesquecíveis."
+
+Subtítulo emocional.
+
+Dois botões:
+
+Solicitar Orçamento
+
+Conheça nossos Eventos
+
+Indicador animado incentivando o scroll.
+
+O Hero precisa causar efeito WOW.
+
+---
+
+# VÍDEO DO HERO
+
+Utilizar um vídeo curto (5 a 8 segundos) em loop, sem áudio, mostrando cenas cinematográficas como:
+
+• mesas elegantemente decoradas
+• garçons servindo
+• taças brindando
+• convidados sorrindo
+• flores
+• iluminação aconchegante
+• detalhes gastronômicos
+• doces finos
+• entrada dos noivos
+• decoração sofisticada
+
+O vídeo deve transmitir emoção.
+
+Nunca parecer propaganda comum.
+
+Caso o vídeo seja substituído futuramente, deixar estrutura preparada.
+
+---
+
+# SOBRE
+
+Grande fotografia.
+
+Texto institucional.
+
+Linha do tempo elegante.
+
+Anos de mercado.
+
+Eventos realizados.
+
+Clientes atendidos.
+
+Equipe especializada.
+
+Números animados utilizando CountUp.
+
+---
+
+# EVENTOS
+
+Criar cards premium para:
+
+Casamentos
+
+Aniversários
+
+Eventos Corporativos
+
+Formaturas
+
+Eventos Sociais
+
+Cada card deve possuir:
+
+Imagem
+
+Título
+
+Descrição
+
+Ícone
+
+Hover sofisticado
+
+Zoom discreto
+
+Sombra elegante
+
+---
+
+# DIFERENCIAIS
+
+Criar uma seção extremamente elegante destacando:
+
+Atendimento personalizado
+
+Chefs especializados
+
+Ingredientes selecionados
+
+Pontualidade
+
+Equipe treinada
+
+Decoração exclusiva
+
+Experiência gastronômica
+
+Menus personalizados
+
+Cada item deve possuir:
+
+Ícone
+
+Título
+
+Descrição
+
+Animação suave
+
+---
+
+# COMO FUNCIONA
+
+Criar uma Timeline elegante.
+
+Contato
+
+Planejamento
+
+Degustação
+
+Organização
+
+Evento
+
+Pós-evento
+
+Com animações.
+
+---
+
+# GALERIA
+
+Layout Masonry.
+
+Inspirado no Pinterest.
+
+Imagens grandes.
+
+Alturas variadas.
+
+Muito elegante.
+
+Ao clicar:
+
+Lightbox.
+
+Zoom.
+
+Transições suaves.
+
+Lazy Loading.
+
+Animações ao aparecer.
+
+---
+
+# DEPOIMENTOS
+
+Carousel elegante.
+
+Cards premium.
+
+Fotos dos clientes.
+
+Cinco estrelas.
+
+Texto.
+
+Nome.
+
+Tipo do evento.
+
+Animação automática lenta.
+
+---
+
+# ESTATÍSTICAS
+
+Eventos realizados
+
+Clientes satisfeitos
+
+Anos de experiência
+
+Avaliação média
+
+Animação CountUp.
+
+---
+
+# FAQ
+
+Accordion premium.
+
+Animações suaves.
+
+Ícones minimalistas.
+
+---
+
+# FORMULÁRIO
+
+Visual extremamente elegante.
+
+Campos grandes.
+
+Validação.
+
+React Hook Form.
+
+Zod.
+
+Botão destacado.
+
+Integração preparada para envio.
+
+---
+
+# CTA FINAL
+
+Imagem emocionante.
+
+Título impactante.
+
+"Seu evento merece ser lembrado para sempre."
+
+Botão:
+
+Solicitar orçamento
+
+Botão WhatsApp.
+
+---
+
+# RODAPÉ
+
+Mapa
+
+Contato
+
+WhatsApp
+
+Instagram
+
+Facebook
+
+Horário
+
+Links rápidos
+
+Copyright
+
+Layout sofisticado.
+
+---
+
+# BOTÕES FLUTUANTES
+
+WhatsApp
+
+Voltar ao topo
+
+Aparecer apenas quando fizer sentido.
+
+Com animações discretas.
+
+---
+
+# EXPERIÊNCIA PREMIUM
+
+Adicionar detalhes que encantem o usuário:
+
+Cursor personalizado elegante.
+
+Loader inicial sofisticado.
+
+Skeleton Loading.
+
+Parallax.
+
+Intersection Observer.
+
+Scroll Progress Bar discreta no topo.
+
+Backgrounds com leves gradientes.
+
+Pequenos efeitos de luz.
+
+Hover extremamente refinado.
+
+Nunca exagerar.
+
+---
+
+# ANIMAÇÕES
+
+Utilizar Framer Motion.
+
+Todas as animações devem parecer naturais.
+
+Priorizar elegância.
+
+Nunca utilizar efeitos infantis.
+
+Jamais utilizar bounce.
+
+As animações devem reforçar a sensação de luxo.
+
+---
+
+# IMAGENS
+
+Utilizar imagens premium mostrando:
+
+Casamentos
+
+Eventos corporativos
+
+Mesas decoradas
+
+Finger foods
+
+Doces finos
+
+Buffet
+
+Taças
+
+Decoração
+
+Convidados felizes
+
+Iluminação sofisticada
+
+As imagens devem poder ser substituídas facilmente.
+
+---
+
+# SEO
+
+Meta Tags
+
+Open Graph
+
+Twitter Cards
+
+Schema.org
+
+robots.txt
+
+sitemap.xml
+
+Canonical
+
+Favicons
+
+Manifest
+
+---
+
+# PERFORMANCE
+
+Lazy Loading
+
+Code Splitting
+
+Componentização
+
+Imagens otimizadas
+
+Pré-carregamento inteligente
+
+Responsividade impecável
+
+---
+
+# ACESSIBILIDADE
+
+Contraste adequado.
+
+ARIA Labels.
+
+Navegação por teclado.
+
+Alt em todas as imagens.
+
+Boas práticas WCAG.
+
+---
+
+# RESPONSIVIDADE
+
+Desktop
+
+Notebook
+
+Tablet
+
+Celular
+
+Tudo precisa parecer desenhado especificamente para cada tamanho de tela.
+
+---
+
+# RESULTADO ESPERADO
+
+O visitante deve sentir:
+
+Elegância.
+
+Luxo.
+
+Confiança.
+
+Desejo.
+
+Emoção.
+
+A Landing Page deve causar um verdadeiro efeito "UAU" logo nos primeiros segundos.
+
+Ela deve transmitir a sensação de que este buffet atende eventos exclusivos e inesquecíveis.
+
+O resultado final deve parecer desenvolvido por uma agência internacional especializada em marcas premium, com código organizado, reutilizável, escalável e pronto para produção.
+
+Todo o conteúdo deve estar em português do Brasil.
