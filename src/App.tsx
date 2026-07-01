@@ -1,6 +1,7 @@
 import { lazy, Suspense, useState, useEffect, useCallback } from 'react'
 
 // Critical path components (loaded eagerly)
+import { ErrorBoundary } from './components/ui/ErrorBoundary'
 import { CustomCursor } from './components/layout/CustomCursor'
 import { ScrollProgress } from './components/layout/ScrollProgress'
 import { Navbar } from './components/layout/Navbar'
@@ -80,27 +81,31 @@ function App() {
         <ScrollProgress />
         <Navbar />
         
-        <Suspense fallback={<SectionFallback />}>
-          <FloatingButtons />
-        </Suspense>
+        <ErrorBoundary>
+          <Suspense fallback={<SectionFallback />}>
+            <FloatingButtons />
+          </Suspense>
+        </ErrorBoundary>
         
         <main>
-          <Hero />
-          <Suspense fallback={<SectionFallback />}><About /></Suspense>
-          <Suspense fallback={<SectionFallback />}><Events /></Suspense>
-          <Suspense fallback={<SectionFallback />}><Differentials /></Suspense>
-          <Suspense fallback={<SectionFallback />}><HowItWorks /></Suspense>
-          <Suspense fallback={<SectionFallback />}><Statistics /></Suspense>
-          <Suspense fallback={<SectionFallback />}><Gallery /></Suspense>
-          <Suspense fallback={<SectionFallback />}><Testimonials /></Suspense>
-          <Suspense fallback={<SectionFallback />}><FAQ /></Suspense>
-          <Suspense fallback={<SectionFallback />}><ContactForm /></Suspense>
-          <Suspense fallback={<SectionFallback />}><FinalCTA /></Suspense>
+          <ErrorBoundary><Hero /></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><About /></Suspense></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><Events /></Suspense></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><Differentials /></Suspense></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><HowItWorks /></Suspense></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><Statistics /></Suspense></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><Gallery /></Suspense></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><Testimonials /></Suspense></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><FAQ /></Suspense></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><ContactForm /></Suspense></ErrorBoundary>
+          <ErrorBoundary><Suspense fallback={<SectionFallback />}><FinalCTA /></Suspense></ErrorBoundary>
         </main>
         
-        <Suspense fallback={<SectionFallback />}>
-          <Footer onOpenPrivacy={() => setShowPrivacy(true)} />
-        </Suspense>
+        <ErrorBoundary>
+          <Suspense fallback={<SectionFallback />}>
+            <Footer onOpenPrivacy={() => setShowPrivacy(true)} />
+          </Suspense>
+        </ErrorBoundary>
 
         {/* LGPD Cookie Consent Banner */}
         <LGPDBanner onConsent={handleConsent} onOpenPrivacy={() => setShowPrivacy(true)} />

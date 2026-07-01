@@ -9,6 +9,22 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
+  optimizeDeps: {
+    include: [
+      'react',
+      'react-dom',
+      'framer-motion',
+      'lucide-react',
+      'swiper',
+      'swiper/react',
+      'swiper/modules',
+      'react-countup',
+      'react-hook-form',
+      '@hookform/resolvers',
+      'zod',
+      'react-intersection-observer',
+    ],
+  },
   build: {
     // Increased warning limit since vendor libs are bundled together
     chunkSizeWarningLimit: 300,
@@ -32,21 +48,5 @@ export default defineConfig({
     // Generate source maps only in development
     sourcemap: false,
   },
-  // Optimize deps pre-bundling
-  optimizeDeps: {
-    include: [
-      'react',
-      'react-dom',
-      'framer-motion',
-      'lucide-react',
-      'swiper',
-      'swiper/react',
-      'swiper/modules',
-      'react-countup',
-      'react-hook-form',
-      '@hookform/resolvers',
-      'zod',
-      'react-intersection-observer',
-    ],
-  },
+
 })

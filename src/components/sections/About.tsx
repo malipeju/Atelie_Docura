@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
-import CountUp from 'react-countup'
 import { useInView } from 'react-intersection-observer'
+import { CountUpDisplay } from '../ui/CountUpDisplay'
 import { SectionTitle } from '../ui/SectionTitle'
 import { ParallaxLayer } from '../ui/ParallaxLayer'
 import { images } from '../../config/images'
@@ -101,14 +101,7 @@ export function About() {
               className="text-center"
             >
               <div className="font-display text-4xl md:text-5xl lg:text-6xl text-charcoal-900 mb-2">
-                {inView && (
-                  <CountUp
-                    end={stat.value}
-                    duration={2.5}
-                    separator="."
-                    suffix={stat.suffix}
-                  />
-                )}
+                {inView && <CountUpDisplay value={stat.value} suffix={stat.suffix} />}
               </div>
               <p className="text-charcoal-500 text-sm md:text-base font-body tracking-wide">
                 {stat.label}

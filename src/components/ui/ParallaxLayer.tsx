@@ -10,13 +10,12 @@ interface ParallaxLayerProps {
 /**
  * ParallaxLayer - creates a subtle parallax scrolling effect on its children.
  *
- * How it works:
- * - Tracks the element's position relative to the viewport using Framer Motion's useScroll
- * - "offset: ['start end', 'end start']" means: progress = 0 when element top
- *   touches viewport bottom, progress = 1 when element bottom touches viewport top
- * - useTransform maps this progress (0→1) to a Y translation range
- * - speed controls intensity: 0.15 means ~15px of movement as element scrolls through
- * - The effect uses CSS transforms (GPU-accelerated) via Framer Motion for 60fps performance
+ * Uses framer-motion's useScroll with a target ref to track the element's
+ * position relative to the viewport. framer-motion batches these internally
+ * for smooth 60fps performance.
+ *
+ * NOTE: Each instance creates a ResizeObserver. Keep the total number of
+ * ParallaxLayer instances on a page to a reasonable amount (≤5).
  */
 export function ParallaxLayer({ children, speed = 0.15, className = '' }: ParallaxLayerProps) {
   const ref = useRef<HTMLDivElement>(null)

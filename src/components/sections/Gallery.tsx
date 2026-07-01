@@ -2,7 +2,6 @@ import { useState, useCallback, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, ChevronLeft, ChevronRight } from 'lucide-react'
 import { SectionTitle } from '../ui/SectionTitle'
-import { ParallaxLayer } from '../ui/ParallaxLayer'
 import { galleryImages } from '../../data/gallery'
 
 export function Gallery() {
@@ -59,7 +58,7 @@ export function Gallery() {
           description="Veja alguns dos momentos especiais que tivemos o privilégio de fazer parte."
         />
 
-        {/* Masonry Grid with Parallax */}
+        {/* Masonry Grid */}
         <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
           {galleryImages.map((image, i) => (
             <motion.button
@@ -73,18 +72,16 @@ export function Gallery() {
               style={{ breakInside: 'avoid' }}
               aria-label={`Abrir imagem: ${image.alt}`}
             >
-              <ParallaxLayer speed={0.08} className="w-full">
-                <img
-                  src={image.src}
-                  alt={image.alt}
-                  loading="lazy"
-                  className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
-                  onError={(e) => {
-                    const target = e.target as HTMLImageElement
-                    target.style.display = 'none'
-                  }}
-                />
-              </ParallaxLayer>
+              <img
+                src={image.src}
+                alt={image.alt}
+                loading="lazy"
+                className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement
+                  target.style.display = 'none'
+                }}
+              />
               <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-all duration-500 flex items-center justify-center pointer-events-none">
                 <span className="text-white text-sm font-body tracking-wider opacity-0 group-hover:opacity-100 transition-opacity duration-500 uppercase">
                   {image.category}

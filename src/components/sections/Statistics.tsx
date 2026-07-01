@@ -1,6 +1,6 @@
 import { useInView } from 'react-intersection-observer'
-import CountUp from 'react-countup'
 import { motion } from 'framer-motion'
+import { CountUpDisplay } from '../ui/CountUpDisplay'
 import { CalendarCheck, Heart, Award, Star } from 'lucide-react'
 
 const stats = [
@@ -41,15 +41,7 @@ export function Statistics() {
                   <Icon className="w-6 h-6 text-gold-400" />
                 </div>
                 <div className="font-display text-4xl md:text-5xl lg:text-6xl text-white mb-2">
-                  {inView && (
-                    <CountUp
-                      end={stat.value}
-                      duration={2.5}
-                      separator="."
-                      decimals={stat.decimals || 0}
-                      suffix={stat.suffix}
-                    />
-                  )}
+                  {inView && <CountUpDisplay value={stat.value} suffix={stat.suffix} decimals={stat.decimals || 0} />}
                 </div>
                 <p className="text-charcoal-400 text-sm md:text-base font-body tracking-wide">
                   {stat.label}
