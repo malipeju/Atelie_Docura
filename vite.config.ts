@@ -30,6 +30,9 @@ export default defineConfig({
     chunkSizeWarningLimit: 300,
     // Manual chunk splitting for optimal caching
     rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, 'app.html'),
+      },
       output: {
         manualChunks(id: string) {
           if (id.includes('node_modules/react/') || id.includes('node_modules/react-dom/') || id.includes('node_modules/framer-motion/')) {
